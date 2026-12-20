@@ -20,7 +20,8 @@ else:
     print("ODD")
 ```
 ## Output
+<img width="672" height="125" alt="Screenshot 2026-12-20 165132" src="https://github.com/user-attachments/assets/009435c2-c5af-4a9e-ac7c-beff3ecf051f" />
 
 
 ## Result
-Thus,the given program is runned successfully.
+Thus,the given program is executed successfully.
