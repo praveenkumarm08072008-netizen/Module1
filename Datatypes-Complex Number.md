@@ -22,6 +22,7 @@ print(x.imag)
 ```
 
 ## Output
+<img width="687" height="172" alt="Screenshot 2026-12-20 165231" src="https://github.com/user-attachments/assets/a40ad323-d513-4196-9662-7c16e20cf612" />
 
 ## Result
-Thus,the given program executed Successfully.
+Thus,the given program is executed Successfully.
