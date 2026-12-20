@@ -14,6 +14,8 @@ men_stepped_on_the_moon=input()
 print(men_stepped_on_the_moon)
 ```
 ## Output
+<img width="675" height="82" alt="Screenshot 2026-12-20 165301" src="https://github.com/user-attachments/assets/f04eb5ff-6fdc-45fe-ae71-a3bc16a4cefc" />
+
 
 ## Result
-Thus,the given program executed Successfully.
+Thus,the given program is executed Successfully.
